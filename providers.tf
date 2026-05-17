@@ -12,7 +12,6 @@ terraform {
 
   # Storing terraform.tfstate remotely in S3 bucket 
   backend "s3" {
-    bucket       = "dataops-terraform-state-582520650274" # A pre-created bucket
     key          = "dataops/terraform.tfstate"
     region       = "us-east-1"
     use_lockfile = true # Preventing two people running terraform apply 
@@ -26,7 +25,7 @@ provider "aws" {
   # Adding these tags to track the resources that created by Terraform
   default_tags {
     tags = {
-      Project   = "dataops-assignment" # What project this belongs to
+      Project   = "cdc-pipeline" # What project this belongs to
       ManagedBy = "terraform"          # Reminding not to edit manually
     }
   }

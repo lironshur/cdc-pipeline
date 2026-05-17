@@ -1,0 +1,13 @@
+# Private SSH keys - never commit!
+cdc-pipeline-key.pem
+cdc-pipeline-key-fixed.pem
+
+# AWS CLI installer
+AWSCLIV2.msi
+
+# Terraform files that should never be committed
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
